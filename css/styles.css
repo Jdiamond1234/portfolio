@@ -62,7 +62,7 @@ body {
 
 .g-nav a:hover,
 .g-nav a.active {
-    
+    text-decoration: underline;
 }
 
 /* Page Styles */
