@@ -201,7 +201,8 @@ body {
 }
 
 .s-card img {
-  width: 100%;
+  width: 775px;
+  max-width: 100%;
   height: auto;
   margin-bottom: 15px;
 }
@@ -231,7 +232,7 @@ body {
 
 
 
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 800px) {
 
     .g-header {
         grid-template-columns: 1fr;
