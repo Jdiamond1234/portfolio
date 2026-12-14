@@ -1,0 +1,10 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio Code settings
+.vscode/
+
+# Environment variables (if you add API keys later)
+.env
